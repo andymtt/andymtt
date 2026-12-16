@@ -1,16 +1,17 @@
-## Hi there 👋
+# Andres Muñoz Trasviña
 
-<!--
-**andymtt/andymtt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a UCLA aerospace engineering student building experience in vehicle integration, robotics, and software. I’m a member of the Rocket Project at UCLA’s Vehicle Engineering subteam and a founding member and former secretary of Mesa Full Self Driving.
 
-Here are some ideas to get you started:
+[Engineering portfolio](https://andymtt.github.io/) · [LinkedIn](https://www.linkedin.com/in/andres-munoz-trasvina)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | My contribution |
+| --- | --- |
+| [Autonomous go-kart](https://andymtt.github.io/#project-kart) | GPS waypoint navigation, MAVLink telemetry, mechanical and electrical integration, and 3D-printed mounts. The team placed fifth nationally in the Autonomous Karting Series. |
+| [Onyx & Graey](https://andymtt.github.io/#project-robosub) | CAD, electrical integration, programming support, and water testing for two RoboSub 2025 vehicles with Team Inspiration. |
+| [Rocket design and fabrication](https://andymtt.github.io/#project-rockets) | CAD revisions and 3D-printed prototypes for a student rocket. Team rocketry work is in progress. |
+| [Data pipelines and detection](https://andymtt.github.io/#project-neboe) | A Python pipeline covering 10,000+ companies and a YOLO bird detection prototype at Neboe LLC. |
+| [Last Stand Arcane Fury](https://andymtt.github.io/#project-arcane-fury) | An AI-assisted browser game prototype with drawn-rune spellcasting, animated feedback, and layered audio. |
+
+I’m interested in engineering internships involving hardware integration, testing, or automation.
