@@ -12,6 +12,5 @@ I’m a UCLA aerospace engineering student building experience in vehicle integr
 | [Onyx & Graey](https://andymtt.github.io/#project-robosub) | CAD, electrical integration, programming support, and water testing for two RoboSub 2025 vehicles with Team Inspiration. |
 | [Rocket design and fabrication](https://andymtt.github.io/#project-rockets) | UCLA team design, fabrication, and OpenRocket simulation. The mid-power design predicted a 3,097 ft apogee against a 3,000 ft target. |
 | [Data pipelines and detection](https://andymtt.github.io/#project-neboe) | A Python pipeline covering 10,000+ companies and a YOLO bird detection prototype at Neboe LLC. |
-| [Last Stand Arcane Fury](https://andymtt.github.io/#project-arcane-fury) | An AI-assisted browser game prototype with drawn-rune spellcasting, animated feedback, and layered audio. |
 
 I’m interested in engineering internships involving hardware integration, testing, or automation.
